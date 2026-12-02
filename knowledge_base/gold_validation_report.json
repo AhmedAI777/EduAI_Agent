@@ -1,0 +1,81 @@
+{
+    "project": "EDUAI",
+    "processing_layer": "gold",
+    "gold_schema_version": "1.0",
+    "validated_at": "2026-12-01T14:25:23.620365+00:00",
+    "summary": {
+        "total_documents": 5,
+        "passed": 5,
+        "warnings": 0,
+        "rejected": 0,
+        "accepted_for_review": 5
+    },
+    "results": [
+        {
+            "file": "01_admission_demo.json",
+            "document_id": "102d9cd34d426b4a",
+            "institution": "PNU",
+            "source_type": "demo",
+            "knowledge_status": "test_only",
+            "service_categories": [
+                "university_admission"
+            ],
+            "status": "passed",
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file": "02_scholarship_demo.json",
+            "document_id": "e06e0481e445d898",
+            "institution": "PNU",
+            "source_type": "demo",
+            "knowledge_status": "test_only",
+            "service_categories": [
+                "scholarships"
+            ],
+            "status": "passed",
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file": "03_teaching_positions_demo.json",
+            "document_id": "844b4006a68f4197",
+            "institution": "PNU",
+            "source_type": "demo",
+            "knowledge_status": "test_only",
+            "service_categories": [
+                "teaching_positions"
+            ],
+            "status": "passed",
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file": "04_lecturer_application_rules_demo.json",
+            "document_id": "5dafef5a9f8f1229",
+            "institution": "PNU",
+            "source_type": "demo",
+            "knowledge_status": "test_only",
+            "service_categories": [
+                "teaching_positions",
+                "academic_careers"
+            ],
+            "status": "passed",
+            "errors": [],
+            "warnings": []
+        },
+        {
+            "file": "05_academic_careers_demo.json",
+            "document_id": "cfa098a5071c29f3",
+            "institution": "PNU",
+            "source_type": "demo",
+            "knowledge_status": "test_only",
+            "service_categories": [
+                "academic_careers"
+            ],
+            "status": "passed",
+            "errors": [],
+            "warnings": []
+        }
+    ]
+}

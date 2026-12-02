@@ -1,0 +1,290 @@
+[
+    {
+        "chunk_id": "1fee4fce51953cd199ea",
+        "content": "EDUAI FICTIONAL DEMO NOT OFFICIAL POLICY Page 1\nEDUAI EDUCATION AI ASSISTANT\nUniversity Admission Guidelines\nFICTIONAL DEMONSTRATION DOCUMENT — NOT AN OFFICIAL UNIVERSITY POLICY\nService: University Admission\nAudience: Prospective students\nAll thresholds, dates, role requirements, and workflow examples below are fictional test data. Do not use\nthem for real admission, funding, hiring, or promotion decisions.\n1. Eligibility Guidelines\nCompleted secondary education or equivalent.\nMeet the program's minimum academic result.\nSatisfy program-specific eligibility conditions.\n2. Required / Supporting Documents\nCompleted admission application.\nAcademic transcript or equivalent record.\nIdentification document only where required by the demo form.\nSupporting academic documents when requested.\n3. Demonstration Requirements\nItem Demo value\nMinimum academic result 70% or equivalent for the demonstration program.\nApplication window 1 September 2026 through 30 November 2026.",
+        "metadata": {
+            "document_id": "102d9cd34d426b4a",
+            "source_file": "01_admission_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 0,
+            "service_categories": [
+                "university_admission"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567322+00:00"
+    },
+    {
+        "chunk_id": "c332d395883160bdb6a6",
+        "content": "Item Demo value\nMinimum academic result 70% or equivalent for the demonstration program.\nApplication window 1 September 2026 through 30 November 2026.\nDocument format PDF preferred for supporting documents.\n4. Application and Review Rules\nLate submissions are treated as late under this demo rule.\nIncomplete applications may remain in Submitted status until information is provided.\nThe AI assistant cannot approve or reject applications.\nOnly an authorized reviewer may change an application decision.\n5. Gmail Notification Demonstration\nDemo sender and recipient: ahmedbalamsh96@gmail.com. Test mode routes all notifications to this same\nmailbox.\nApplication received: includes application reference and selected service.\nMore information required: lists missing items; this is not a rejection.\nUnder Review / Processing: confirms the recorded workflow status.\nApproved: reports the authorized reviewer's recorded demo decision.\nRejected: includes the authorized reviewer's documented reason.",
+        "metadata": {
+            "document_id": "102d9cd34d426b4a",
+            "source_file": "01_admission_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 1,
+            "service_categories": [
+                "university_admission"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567351+00:00"
+    },
+    {
+        "chunk_id": "a22744f1265c53c469ff",
+        "content": "d workflow status.\nApproved: reports the authorized reviewer's recorded demo decision.\nRejected: includes the authorized reviewer's documented reason.\n6. AI Response and Safety Rules\nGround answers in retrieved evidence and identify the source document.\nDistinguish minimum eligibility from final approval or appointment.\nDo not invent deadlines, vacancies, awards, salaries, interview dates, or decisions.\nState when evidence is missing or conflicting.\nValidation errors or missing documents are not rejection; only an authorized reviewer may reject.\nPrototype note: Intended for EduAI RAG retrieval, evidence display, application workflow, and Gmail\nnotification testing only.",
+        "metadata": {
+            "document_id": "102d9cd34d426b4a",
+            "source_file": "01_admission_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 2,
+            "service_categories": [
+                "university_admission"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567388+00:00"
+    },
+    {
+        "chunk_id": "390a179a94cbc419f35b",
+        "content": "EDUAI FICTIONAL DEMO NOT OFFICIAL POLICY Page 1\nEDUAI EDUCATION AI ASSISTANT\nScholarship Guidelines\nFICTIONAL DEMONSTRATION DOCUMENT — NOT AN OFFICIAL UNIVERSITY POLICY\nService: Scholarships\nAudience: Eligible university students\nAll thresholds, dates, role requirements, and workflow examples below are fictional test data. Do not use\nthem for real admission, funding, hiring, or promotion decisions.\n1. Eligibility Guidelines\nBe enrolled at an eligible university or program.\nMeet the minimum academic performance requirement.\nSatisfy scholarship-specific conditions.\n2. Required / Supporting Documents\nScholarship application.\nCurrent academic transcript.\nProof of university enrollment.\nIdentification document only where required.\nAdditional evidence when requested.\n3. Demonstration Requirements\nItem Demo value\nMinimum GPA 3.00 on a 4.00 scale for the demo scholarship.\nApplication window 1 October 2026 through 15 December 2026.\nEnrollment Actively enrolled during the application period.",
+        "metadata": {
+            "document_id": "e06e0481e445d898",
+            "source_file": "02_scholarship_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 0,
+            "service_categories": [
+                "scholarships"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567585+00:00"
+    },
+    {
+        "chunk_id": "f8dc33d461eda5354327",
+        "content": "cale for the demo scholarship.\nApplication window 1 October 2026 through 15 December 2026.\nEnrollment Actively enrolled during the application period.\n4. Application and Review Rules\nMeeting the minimum GPA does not guarantee approval.\nRequired evidence must be present for full review.\nLate applications follow the stated demo deadline rule.\nThe AI assistant does not award scholarships.\n5. Gmail Notification Demonstration\nDemo sender and recipient: ahmedbalamsh96@gmail.com. Test mode routes all notifications to this same\nmailbox.\nApplication received: includes application reference and selected service.\nMore information required: lists missing items; this is not a rejection.\nUnder Review / Processing: confirms the recorded workflow status.\nApproved: reports the authorized reviewer's recorded demo decision.\nRejected: includes the authorized reviewer's documented reason.\n6. AI Response and Safety Rules\nGround answers in retrieved evidence and identify the source document.",
+        "metadata": {
+            "document_id": "e06e0481e445d898",
+            "source_file": "02_scholarship_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 1,
+            "service_categories": [
+                "scholarships"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567596+00:00"
+    },
+    {
+        "chunk_id": "c55ac28aa960326355db",
+        "content": "es the authorized reviewer's documented reason.\n6. AI Response and Safety Rules\nGround answers in retrieved evidence and identify the source document.\nDistinguish minimum eligibility from final approval or appointment.\nDo not invent deadlines, vacancies, awards, salaries, interview dates, or decisions.\nState when evidence is missing or conflicting.\nValidation errors or missing documents are not rejection; only an authorized reviewer may reject.\nPrototype note: Intended for EduAI RAG retrieval, evidence display, application workflow, and Gmail\nnotification testing only.",
+        "metadata": {
+            "document_id": "e06e0481e445d898",
+            "source_file": "02_scholarship_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 2,
+            "service_categories": [
+                "scholarships"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567603+00:00"
+    },
+    {
+        "chunk_id": "fb6540cc719c01e3902a",
+        "content": "EDUAI FICTIONAL DEMO NOT OFFICIAL POLICY Page 1\nEDUAI EDUCATION AI ASSISTANT\nUniversity Teaching Position Guidelines\nFICTIONAL DEMONSTRATION DOCUMENT — NOT AN OFFICIAL UNIVERSITY POLICY\nService: University Teaching Positions\nAudience: Lecturers and teaching applicants\nAll thresholds, dates, role requirements, and workflow examples below are fictional test data. Do not use\nthem for real admission, funding, hiring, or promotion decisions.\n1. Eligibility Guidelines\nHold the academic degree specified for the position.\nSpecialization should match the advertised teaching field.\nRelevant teaching experience may be required.\n2. Required / Supporting Documents\nAcademic CV.\nDegree certificates and academic records.\nEvidence of relevant teaching experience.\nAcademic or professional references.\n3. Demonstration Requirements\nItem Demo value\nMinimum qualification Master's degree for the demonstration lecturer position.\nTeaching experience At least 2 years of relevant teaching experience.",
+        "metadata": {
+            "document_id": "844b4006a68f4197",
+            "source_file": "03_teaching_positions_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 0,
+            "service_categories": [
+                "teaching_positions"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567745+00:00"
+    },
+    {
+        "chunk_id": "ba479b412a5b094b96b2",
+        "content": "e\nMinimum qualification Master's degree for the demonstration lecturer position.\nTeaching experience At least 2 years of relevant teaching experience.\nApplication window 15 September 2026 through 15 November 2026.\n4. Application and Review Rules\nMinimum requirements do not guarantee appointment.\nSpecialization relevance is assessed against position requirements.\nMissing or invalid documents may delay review.\nOnly an authorized reviewer may approve or reject.\n5. Gmail Notification Demonstration\nDemo sender and recipient: ahmedbalamsh96@gmail.com. Test mode routes all notifications to this same\nmailbox.\nApplication received: includes application reference and selected service.\nMore information required: lists missing items; this is not a rejection.\nUnder Review / Processing: confirms the recorded workflow status.\nApproved: reports the authorized reviewer's recorded demo decision.\nRejected: includes the authorized reviewer's documented reason.\n6. AI Response and Safety Rules",
+        "metadata": {
+            "document_id": "844b4006a68f4197",
+            "source_file": "03_teaching_positions_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 1,
+            "service_categories": [
+                "teaching_positions"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567753+00:00"
+    },
+    {
+        "chunk_id": "a74f914e482cb5d9c74a",
+        "content": "orts the authorized reviewer's recorded demo decision.\nRejected: includes the authorized reviewer's documented reason.\n6. AI Response and Safety Rules\nGround answers in retrieved evidence and identify the source document.\nDistinguish minimum eligibility from final approval or appointment.\nDo not invent deadlines, vacancies, awards, salaries, interview dates, or decisions.\nState when evidence is missing or conflicting.\nValidation errors or missing documents are not rejection; only an authorized reviewer may reject.\nPrototype note: Intended for EduAI RAG retrieval, evidence display, application workflow, and Gmail\nnotification testing only.",
+        "metadata": {
+            "document_id": "844b4006a68f4197",
+            "source_file": "03_teaching_positions_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 2,
+            "service_categories": [
+                "teaching_positions"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567759+00:00"
+    },
+    {
+        "chunk_id": "d0912863da489b059cf5",
+        "content": "EDUAI FICTIONAL DEMO NOT OFFICIAL POLICY Page 1\nEDUAI EDUCATION AI ASSISTANT\nLecturer & Academic Application Rules\nFICTIONAL DEMONSTRATION DOCUMENT — NOT AN OFFICIAL UNIVERSITY POLICY\nService: Lecturer and Academic Applications\nAudience: Lecturers and academic professionals\nAll thresholds, dates, role requirements, and workflow examples below are fictional test data. Do not use\nthem for real admission, funding, hiring, or promotion decisions.\n1. Eligibility Guidelines\nApplicants may provide professional, academic, teaching, research, and reference information.\nSubmit only information relevant to the selected service.\n2. Required / Supporting Documents\nRelevant CV and academic/professional records.\nDegree certificates, teaching or research evidence, and references where relevant.\nPDF supporting documents within the configured file-size limit.\nApplication documents are separate from the RAG knowledge base.\n3. Demonstration Requirements\nItem Demo value",
+        "metadata": {
+            "document_id": "5dafef5a9f8f1229",
+            "source_file": "04_lecturer_application_rules_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 0,
+            "service_categories": [
+                "teaching_positions",
+                "academic_careers"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567968+00:00"
+    },
+    {
+        "chunk_id": "9769bb410d9635647dd6",
+        "content": "s within the configured file-size limit.\nApplication documents are separate from the RAG knowledge base.\n3. Demonstration Requirements\nItem Demo value\nReview authority Authorized reviewers control status changes.\nRejection reason A rejection must have a documented reason.\nDemo status path Submitted → Under Review → Processing → Approved or Rejected.\n4. Application and Review Rules\nAI explains requirements but makes no hiring decisions.\nUnauthorized users cannot change application status.\nApproved and Rejected are terminal demo states.\nDo not fabricate vacancies, salaries, interview dates, or offers.\n5. Gmail Notification Demonstration\nDemo sender and recipient: ahmedbalamsh96@gmail.com. Test mode routes all notifications to this same\nmailbox.\nApplication received: includes application reference and selected service.\nMore information required: lists missing items; this is not a rejection.\nUnder Review / Processing: confirms the recorded workflow status.",
+        "metadata": {
+            "document_id": "5dafef5a9f8f1229",
+            "source_file": "04_lecturer_application_rules_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 1,
+            "service_categories": [
+                "teaching_positions",
+                "academic_careers"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567982+00:00"
+    },
+    {
+        "chunk_id": "696953bc28cc33a7453e",
+        "content": "ed service.\nMore information required: lists missing items; this is not a rejection.\nUnder Review / Processing: confirms the recorded workflow status.\nApproved: reports the authorized reviewer's recorded demo decision.\nRejected: includes the authorized reviewer's documented reason.\n6. AI Response and Safety Rules\nGround answers in retrieved evidence and identify the source document.\nDistinguish minimum eligibility from final approval or appointment.\nDo not invent deadlines, vacancies, awards, salaries, interview dates, or decisions.\nState when evidence is missing or conflicting.\nValidation errors or missing documents are not rejection; only an authorized reviewer may reject.\nPrototype note: Intended for EduAI RAG retrieval, evidence display, application workflow, and Gmail\nnotification testing only.",
+        "metadata": {
+            "document_id": "5dafef5a9f8f1229",
+            "source_file": "04_lecturer_application_rules_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 2,
+            "service_categories": [
+                "teaching_positions",
+                "academic_careers"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.567989+00:00"
+    },
+    {
+        "chunk_id": "257a1426907d5f0165c3",
+        "content": "EDUAI FICTIONAL DEMO NOT OFFICIAL POLICY Page 1\nEDUAI EDUCATION AI ASSISTANT\nAcademic Career Guidelines\nFICTIONAL DEMONSTRATION DOCUMENT — NOT AN OFFICIAL UNIVERSITY POLICY\nService: Academic Careers\nAudience: Lecturers, researchers, and academic professionals\nAll thresholds, dates, role requirements, and workflow examples below are fictional test data. Do not use\nthem for real admission, funding, hiring, or promotion decisions.\n1. Eligibility Guidelines\nHave a qualification appropriate to the target career path.\nRelevant research, teaching, or academic experience may be required.\nSpecialization should align with the role.\n2. Required / Supporting Documents\nAcademic CV.\nDegree certificates or academic records.\nResearch or academic experience evidence.\nProfessional or academic references.\n3. Demonstration Requirements\nItem Demo value\nMinimum qualification Doctoral degree for the demonstration research-track position.",
+        "metadata": {
+            "document_id": "cfa098a5071c29f3",
+            "source_file": "05_academic_careers_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 0,
+            "service_categories": [
+                "academic_careers"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.568134+00:00"
+    },
+    {
+        "chunk_id": "decbebf8de1b953a9bfd",
+        "content": "cademic references.\n3. Demonstration Requirements\nItem Demo value\nMinimum qualification Doctoral degree for the demonstration research-track position.\nResearch evidence At least 2 relevant research outputs or equivalent evidence.\nApplication window 1 October 2026 through 31 December 2026.\n4. Application and Review Rules\nRequirements depend on the target role.\nMinimum qualifications do not guarantee appointment or promotion.\nReferences and supporting evidence may be required.\nThe AI assistant provides guidance only.\n5. Gmail Notification Demonstration\nDemo sender and recipient: ahmedbalamsh96@gmail.com. Test mode routes all notifications to this same\nmailbox.\nApplication received: includes application reference and selected service.\nMore information required: lists missing items; this is not a rejection.\nUnder Review / Processing: confirms the recorded workflow status.\nApproved: reports the authorized reviewer's recorded demo decision.",
+        "metadata": {
+            "document_id": "cfa098a5071c29f3",
+            "source_file": "05_academic_careers_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 1,
+            "service_categories": [
+                "academic_careers"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.568142+00:00"
+    },
+    {
+        "chunk_id": "8013961a6e11186c5352",
+        "content": "not a rejection.\nUnder Review / Processing: confirms the recorded workflow status.\nApproved: reports the authorized reviewer's recorded demo decision.\nRejected: includes the authorized reviewer's documented reason.\n6. AI Response and Safety Rules\nGround answers in retrieved evidence and identify the source document.\nDistinguish minimum eligibility from final approval or appointment.\nDo not invent deadlines, vacancies, awards, salaries, interview dates, or decisions.\nState when evidence is missing or conflicting.\nValidation errors or missing documents are not rejection; only an authorized reviewer may reject.\nPrototype note: Intended for EduAI RAG retrieval, evidence display, application workflow, and Gmail\nnotification testing only.",
+        "metadata": {
+            "document_id": "cfa098a5071c29f3",
+            "source_file": "05_academic_careers_demo.pdf",
+            "page_number": 1,
+            "chunk_index": 2,
+            "service_categories": [
+                "academic_careers"
+            ],
+            "source_type": "demo",
+            "institution": "PNU",
+            "is_official": false,
+            "knowledge_status": "test_only",
+            "knowledge_id": "PNU_DEMO_POLICY"
+        },
+        "created_at": "2026-12-01T13:46:45.568149+00:00"
+    }
+]
